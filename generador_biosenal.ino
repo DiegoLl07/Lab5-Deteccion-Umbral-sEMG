@@ -2,7 +2,7 @@
 #include <avr/pgmspace.h>
 #include "semg.h"  // Con 'PROGMEM' agregado en SEMG[]
 
-// En el Lab 5 la señal va 10x más lento que en el Lab 4 (204.8 Hz -> 150 s en total).
+// En el Lab 5 la señal va 10x más lenta que en el Lab 4 (204.8 Hz -> 150 s en total).
 // Si queremos que la simulación en Proteus avance 5 veces más rápido, cambiamos el 1 por 5.
 const uint8_t VELOCIDAD_SIM = 10;
 
